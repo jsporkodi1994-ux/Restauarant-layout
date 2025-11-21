@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        body{font-family: poppins;}
+         .column{float:left;
+        width: 30%;
+        padding:40px;}
+        .row:after{content:"";
+                    display:table;
+                    clear:both;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <img src="tablereserv.png" alt="reserved table" width="100%" height="60%">
+
+    <h1 style="text-align: center;background-color: #B89C65; color: white; height: 120px;">Reservation Table</h1>
+    <div class="row">
+        <div class="column">
+    <select>
+        <option value="select">Select Location</option>
+        <option value="egmore">Egmore</option>
+    </select>
+    </div></div>
+
+    <div class="row">
+        <div class="column">
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name">
+        </div>
+        <div class="column">
+            <label for="mail">Email</label><br>
+            <input type="email" id="mail" name="mail">
+        </div>
+    </div>
+     <div class="row">
+        <div class="column">
+            <label for="mob">MObile</label><br>
+            <input type="tel" id="mob" name="mob">
+        </div>
+        <div class="column">
+            <label for="date">Date</label><br>
+            <input type="date" id="date" name="date">
+        </div>
+    </div>
+     <div class="row">
+        <div class="column">
+            <label for="time">Time</label><br>
+            <input type="time" id="time" name="time">
+        </div>
+        <div class="column">
+           <a href="pay.html" style="border: 1px solid #B89C65; background-color: #B89C65; color: white;">submit to pay</a>
+        </div>
+    </div>
+
+
+
+
+
+
+    
+        <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+    
+</body>
+</html>

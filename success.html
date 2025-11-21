@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        .suc{ text-align: center;font-size: 25px; font-family: poppins;}
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+    <div class="suc">
+        <img src="tick.PNG" alt="tick">
+        <h3>Reservation confirmed</h3>
+        <p> your table has been reserved</p>
+        <br><br><br>
+        <p>A confirmation email has been sent to :</p>
+        <p>amjaaan@gmail.com</p>
+    </div>
+    <img src="success.png" alt="mail" width="100%" height="30%">
+
+
+
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

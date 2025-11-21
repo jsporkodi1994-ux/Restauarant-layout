@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        body{font-family: poppins;}
+        .Navigation-Bar{ background-color: #B89C65;}
+        .Navigation-Bar ul{ list-style: none; gap: 200px;display: flex; font-size: 30px;
+            height: 60px; align-items: center;margin-left:100px ;  color: white; }
+        .Navigation-Bar a{color: white;text-decoration: none ;}
+        .Navigation-Bar a:hover{color:black;}
+        .book{ background-color: #8f8a83;height: 150px;}
+        .book h1{color:#B89C65 ; font-size: 40px;}
+        .book p{color: white;font-size: 20px;}
+        .column {
+            float: left;
+            width: 32%;
+            padding: 10px;
+                }
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+                    }
+      
+        .aniimage{   position: absolute;
+    width: 100px;
+    height: auto;
+    animation-name: alternate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear; /* Constant speed */
+animation-direction: alternate;}
+
+
+
+/* Define the movement using @keyframes */
+@keyframes moveDiagonal {
+    0% {
+        /* Start position (already set in individual classes) */
+        transform: translate(0, 0); 
+    }
+    100% {
+        /* End position: move towards the center of the container */
+        /* You can adjust these values based on your container size */
+        transform: translate(250px, 150px); 
+    }}
+    
+    
+    </style>
+</head>
+<body>
+    <section>
+        <nav class="Navigation-Bar">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="aboutus.html">About us</a></li>
+                <li><a href="contactus.html">Contact us</a></li>
+                <li><a href="home.html">Help</a></li>
+            </ul>
+        </nav>
+        <div class="book">
+            <div class="row">
+                <div class="column">
+                    <h1>Book<span style="color: black;">mytable</span></h1>
+                    <p>Never wait for your meal</p>
+                </div>
+                <div class="column">
+                    <input type="text" placeholder="Search" style="border: 1px solid black; border-radius: 20px;height: 80px; width: 500px;margin-top: 50px;"><i class="fa fa-search"></i>
+                </div>
+                <div class="column">
+                    <a href="register.html" id="Register">Register</a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+     <img src="home.png" alt="plate" width="100%" height="80%">
+
+    <h1 style="text-align: center; font-size: 25px;">Explore restaurant your city</h1>
+
+    <div class="ani">
+        <img src="home1.png" alt="food" height="300px" width="500px" class="aniimage img1">
+        <img src="home2.png" alt="food" height="300px" width="500px" class="aniimage img2">
+        <img src="home3.png" alt="food" height="300px" width="500px" class="aniimage img3">
+        <img src="home4.png" alt="food" height="300px" width="500px" class="aniimage img4">
+            
+    </div>
+
+    <h1 style="text-align: center;"> How it works</h1>
+    <img src="howitworks.PNG" alt="works" width="100%" height="60%">
+
+   <h1 style="text-align: center;"> Customer Review</h1>
+   <img src="about.png" alt="home" height="40%" width="100%">
+   <img src="h12.PNG" alt="home" widht="100%"height=70%>    
+
+
+       <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+    
+</body>
+</html>

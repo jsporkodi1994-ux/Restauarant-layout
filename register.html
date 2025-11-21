@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="header-placeholder"></div>
+    <div id="mypopup" class="popup-overlay">
+                <div class="popup-content">
+                    <h1>Register Free!</h1>
+                    <input type="text" placeholder="Enter your Email"><br>
+                    <input type="password" placeholder="Password"><br>
+                    <a href="home.html" class="login">Login</a>
+                    <p style="color: black;">Forget your Password?</p>
+                    <p style="color: black;">------Sign up using-------</p>
+
+                </div>
+            </div>
+
+
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Document</title>
+     <style>
+        body{font-family: poppins;}
+        .Navigation-Bar{ background-color: #B89C65;}
+        .Navigation-Bar ul{ list-style: none; gap: 200px;display: flex; font-size: 30px;
+            height: 60px; align-items: center;margin-left:100px ;  color: white; }
+        .Navigation-Bar a{color: white;text-decoration: none ;}
+        .Navigation-Bar a:hover{color:black;}
+        .book{ background-color: #8f8a83;height: 150px; display: flex;
+    justify-content: space-between; /* Pushes icon group to the left, profile to the right */
+    align-items: center;
+    padding: 10px 20px;}
+        .book h1{color:#B89C65 ; font-size: 40px;}
+        .book p{color: white;font-size: 20px;}
+        .column {
+            float: left;
+            width: 29%;
+            padding: 10px;
+                }
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+                    }
+        .icon-group {
+    display: flex;
+    gap: 25px; /* Spacing between icons */
+}
+
+.icon {
+    width: 24px; /* Adjust size as needed */
+    height: 24px;
+    /* Optional: apply a filter to color the icons beige/gold to match the image */
+    filter: invert(70%) sepia(10%) saturate(400%) hue-rotate(5deg) brightness(85%) contrast(80%);
+}
+
+.profile-pic {
+    width: 60px; /* Size of the profile picture */
+    height: 60px;
+    border-radius: 50%; /* Makes the image a perfect circle */
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    border: 3px solid #fff; /* Optional white border seen in the image */
+}
+
+.navbar-container {
+    display: flex; /* Aligns children (logo, search, user) in a row */
+    justify-content: space-between; /* Puts space between the three main sections */
+    align-items: center; /* Centers items vertically */
+    background-color: #edebe6; /* The main beige color of the bar */
+    padding: 10px 50px;
+    border-bottom: 2px solid #c7a97e; /* Gold-like border at the bottom */
+}
+
+/* Logo Section */
+.logo-main {
+    color: #c7a97e; /* Gold color for "Book" */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-secondary {
+    color: #333; /* Darker color for "mytable" */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.tagline {
+    font-size: 12px;
+    color: #888;
+    margin-top: 2px;
+}
+
+/* Search Form Section */
+.search-form {
+    display: flex;
+    flex-grow: 1; /* Allows the search bar to take up available space */
+    margin: 0 40px; /* Space on either side */
+    max-width: 600px; /* Prevents it from getting too wide on large screens */
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px 0 0 25px; /* Rounded left corners */
+    background-color: #fcfbf8;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-button {
+    padding: 0 20px;
+    border: none;
+    border-radius: 0 25px 25px 0; /* Rounded right corners */
+    background-color: #fcfbf8;
+    cursor: pointer;
+    color: #333;
+}
+
+/* User Section (Icons and Profile Pic) */
+.user-section {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between icons and pic */
+}
+
+.icon {
+    color: #c7a97e; /* Gold color for the icons */
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    background-color: #aaa; /* Placeholder color for the image */
+    border-radius: 50%; /* Makes it a circle */
+    border: 2px solid #c7a97e;
+    /* In a real scenario, you'd use a background image property here */
+}
+    </style>
+                
+</head>
+<body>
+     <section>
+        <nav class="Navigation-Bar">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="aboutus.html">About us</a></li>
+                <li><a href="contactus.html">Contact us</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </nav>
+        
+    <header class="navbar-container">
+        <div class="logo-section">
+            <span class="logo-main">Book</span><span class="logo-secondary">mytable</span>
+            <p class="tagline">Never wait for your meal.</p>
+        </div>
+
+        <form class="search-form" action="#" method="get">
+            <input type="text" placeholder="Search" name="search" class="search-input">
+            <button type="submit" class="search-button">
+                <i class="fa fa-search"></i>
+            </button>
+        </form>
+
+        <div class="user-section">
+            <!-- Icons using Font Awesome classes -->
+            <i class="fa-regular fa-bell icon"></i>
+             <a href="contactus.html"><i class="fas fa-user"></i></a>
+            <a href="wish.html"><i class="fa-regular fa-heart icon"></i></a>
+            <!-- Placeholder for user profile image -->
+            <div class="profile-pic">
+                <img src="Photo by Dani.png" alt="profile" width="100%">
+            </div>
+        </div>
+    </header>
+</body>
+</html>

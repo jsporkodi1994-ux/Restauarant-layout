@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        body {
+    font-family: poppins;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1; /* Allows main content to grow and push the footer down */
+}
+
+.site-footer {
+    background-color: #e0d8bf; /* Main background color */
+    color: #333;
+    padding: 40px 20px 20px;
+    margin-top: auto; /* Pushes the footer to the bottom */
+    width: 100%; font-size: 25px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Top section with 4 columns */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px;
+}
+
+.footer-col h4 {
+    color: #333;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li a {
+    color: #555;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-divider {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 30px 0;
+}
+
+/* Middle section with 3 columns */
+.footer-middle {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-col-middle ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col-middle ul li a {
+    color: #555;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Bottom section (dark background) */
+.footer-bottom {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact-info i {
+    margin-right: 10px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-top, .footer-middle, .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-icons {
+        margin-top: 15px;
+    }
+}
+
+    </style>
+</head>
+<body>
+     <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Customer Reviews</a></li>
+                        <li><a href="#">Add Your Restaurent</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Policy Info</h4>
+                    <ul>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Cookies Policy</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Cities</h4>
+                    <ul>
+                        <li><a href="#">Chennai</a></li>
+                        <li><a href="#">Bangalore</a></li>
+                        <li><a href="#">Hyderabad</a></li>
+                        <li><a href="#">Mumbai</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Booking Status</a></li>
+                        <li><a href="#">Add Restaurent</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-middle">
+                <div class="footer-col-middle">
+                    <ul>
+                        <li><a href="#">Restaurent in Chennai</a></li>
+                        <li><a href="#">Restaurent in Pune</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-middle">
+                    <ul>
+                        <li><a href="#">Restaurent in Bangalore</a></li>
+                        <li><a href="#">Restaurent in Kolkata</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-middle">
+                    <ul>
+                        <li><a href="#">Restaurent in Hyderabad</a></li>
+                        <li><a href="#">Restaurent in Mumbai</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2025 Book My Table.Co.in. All rights reserved.</p>
+                </div>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> (123) 8940-985498</p>
+                    <p><i class="fas fa-envelope"></i> Info@Bookmytable.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Chennai 54375387</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        body{font-family: poppins;}
+        .success:hover{text-transform: Reservation success;}
+         .column{float:left;
+        width: 30%;
+        padding:40px;}
+        .row:after{content:"";
+                    display:table;
+                    clear:both;}
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+
+     <h1 style="text-align: center;background-color: #B89C65; color: white; height: 120px;">Reservation Table</h1>
+
+     <div class="row">
+        <div class="column">
+            <label for="name">Card holder name</label><br>
+            <input type="text" id="name" name="name">
+        </div>
+        <div class="column">
+            <label for="num">Card Number</label><br>
+            <input type="number" id="num" name="num">
+        </div>
+     </div>
+      <div class="row">
+        <div class="column">
+            <label for="date">Expiry date</label><br>
+            <input type="date" id="date" name="date">
+        </div>
+        <div class="column">
+            <label for="cvv">cvv</label><br>
+            <input type="number" id="cvv" name="cvv">
+        </div>
+     </div>
+     <div class="row">
+        <div class="column">
+
+        </div>
+        <div class="column">
+            <a href="success.html" class="success" style="border: 1px solid #B89C65; background-color: #B89C65; color: white;">proceed</a>
+        </div>
+     </div>
+
+
+
+      <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

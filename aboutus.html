@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        body{font-family: poppins;}
+        section p{  max-width: 1000px; 
+    /* Centers the container horizontally */
+    margin: 0 auto; 
+    /* Adds internal space around the text */
+    padding: 20px; 
+    /* Sets the text color to a soft dark tone */
+    color: #4a4a4a;
+ line-height: 1.5; 
+    /* Adds margin between paragraphs */
+    margin-bottom: 1em; 
+    /* Adjusts the font size */
+    font-size: 25px; }
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+     <section>
+        <h1 style="text-align: center;">About us</h1>
+       <p>
+            At DineReserve we bring you a seamless dining experience by letting you reserve your favorite restaurant table with just a few clicks. Whether it's a romantic dinner, a family celebration or a business lunch we help you skip the queue and get the best seat in the house.
+        </p>
+        <p>
+            With real-time availability, curated restaurant listings, and instant booking confirmation, dining out has never been this convenient. Our mission is simple – make every meal an occasion worth remembering.
+        </p>
+     </section>
+     <img src="about.png" alt="about" height="60%" width="100%">
+
+
+      <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+
+</body>
+</html>

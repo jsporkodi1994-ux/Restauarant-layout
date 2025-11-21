@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background-color: #e0d8bf;}
+        .column {
+            float: left;
+            width: 40%;
+            padding: 10px;
+                }
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+                    }
+        .submit{border: 1px solid #B89C65; color: white;background-color: #B89C65;
+        text-decoration: none; height: 25px; width: 25px;}
+        .submit:hover{ text-transform: Submitted Success;}
+        .contact{ padding-left: 70px; text-align: center;border: 1px solid white; background-color: white;
+        box-sizing: border-box;}
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+    <h1 style="text-align: center;">Contact us <i class="fa-regular fa-heart icon"></i></h1>
+    <div class="contact">
+        <div class="row">
+            <div class="column">
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name">
+            </div>
+            <div class="column">
+                <label for="mail">Email Id</label><br>
+                <input type="email" id="mail" name="mail">
+            </div>
+        </div>
+        <div class="row">
+            <div class="column">
+                <label for="mob">mobile number</label><br>
+                <input type="tel" id="mob" name="mob">
+            </div>
+            <div class="column">
+                <label for="query">Message for query</label><br>
+                <textarea id="query" rows="2" column="5"></textarea>
+            </div>
+        </div>
+        <div class="row">
+            <div class="column">
+               <h3>Customer support</h3>
+               <p>Helpline Number: +91 9876543210</p>
+            </div>
+            <div class="column">
+               <a href="home.html" class="submit">Submit</a>
+            </div>
+        </div>
+    </div>
+    <img src="contact.png" alt="contact" width="100%" height="40%">
+
+      <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

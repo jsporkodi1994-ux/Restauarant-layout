@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Document</title>
+    <style>
+        body{font-family: poppins;}
+        .column{float:left;
+        width: 30%;
+        padding:40px;}
+        .row:after{content:"";
+                    display:table;
+                    clear:both;}
+        .contact{ font-size: x-large;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <h2 style="text-align: center; font-size: xx-large;">Need Help</h2>
+    <p style="text-align: justify; font-size: 28px;">We are here to help you with bookings , information , payments or anythingrelated to your <br>
+    Table Reservation experience. Reach out to us via phone, email or chat- our support team is<br>
+ready to assist you and make your food smooth and enjoyable.</p>
+    <img src="help.png" alt="help" width="100%" height="70%">
+<div class="contact">
+    <div class="row">
+        <div class="column">
+            <h1>Book<span style="color: black;">mytable</span></h1><br><br><br><br>
+        </div>
+        <div class="column">
+            <h4>Branch Email Id</h4>
+            <h5>Email: support@bookmytable.com</h5>
+            <h5>Email: support@bookmytable.com</h5>
+            <h5>Email: support@bookmytable.com</h5>
+        </div>
+        <div class="column">
+            <h4>Branch Supervisor</h4>
+            <h5>Contact Number</h5>
+            <h5>+91 9876543210</h5>
+        </div>
+    </div>
+    <div class="row">
+        <div class="column">
+            <h4>Head Office</h4>
+            <h5> Book mytable</h5>
+            <h5>123 Green Wheels Avenue</h5>
+            <h5>Ecocity, New Delhi- 110001,</h5>
+            <h5> India.</h5>
+        </div>
+        <div class="column">
+            <h4> Branch Manager</h4>
+            <h5> Whatsapp : +91 98765 43210</h5>
+        </div>
+        <div class="column">
+            <h4>Branch Director</h4>
+            <h5>ContactNumber: +91 9876789987</h5>
+        </div>
+    </div>
+</div>
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>
